@@ -9,7 +9,7 @@ Hands-on projects in SQL, Python, Power BI and Excel. Each project folder has it
 ### SQL
 | # | Project | What I did | Skills |
 |---|---|---|---|
-| 1 | [E-commerce Orders: SQL Data Cleaning](SQL/01-Ecommerce-Data-Cleaning) | Cleaned a messy 10,000-row orders dataset to 9,500 validated rows, then analysed sales by city, month, payment method and order status | MySQL, Window Functions, CASE, REGEXP, Data Types |
+| 1 | [E-commerce Orders: SQL Data Cleaning](SQL/Ecommerce-Data-Cleaning) | Cleaned a messy 10,000-row orders dataset to 9,500 validated rows, then analysed sales by city, month, payment method and order status | MySQL, Window Functions, CASE, REGEXP, Data Types |
 
 ### Python
 _Coming soon_
