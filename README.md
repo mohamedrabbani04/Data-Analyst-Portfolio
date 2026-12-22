@@ -12,7 +12,9 @@ Hands-on projects in SQL, Python, Power BI and Excel. Each project folder has it
 | 1 | [E-commerce Orders: SQL Data Cleaning](SQL/Ecommerce-Data-Cleaning) | Cleaned a messy 10,000-row orders dataset to 9,500 validated rows, then analysed sales by city, month, payment method and order status | MySQL, Window Functions, CASE, REGEXP, Data Types |
 
 ### Python
-_Coming soon_
+| # | Project | What I did | Skills |
+|---|---|---|---|
+| 1 | [Airbnb NYC: Python Data Cleaning](Python/Airbnb-Data-Cleaning) | Cleaned 48,895 NYC Airbnb listings: filled missing values, removed invalid prices, treated outliers with IQR and documented every decision | Python, Pandas, NumPy, Matplotlib, Data Cleaning, IQR |
 
 ### Power BI
 _Coming soon_
