@@ -20,7 +20,9 @@ Hands-on projects in SQL, Python, Power BI and Excel. Each project folder has it
 _Coming soon_
 
 ### Excel
-_Coming soon_
+| # | Project | What I did | Skills |
+|---|---|---|---|
+| 1 | [Superstore Sales Dashboard](Excel/Superstore-Sales-Dashboard) | Built an interactive dashboard on 9,994 sales records with KPIs and slicers, and fixed charts that did not update with filters | Excel, Pivot Tables, Charts, Slicers, GETPIVOTDATA |
 
 ## Tools
 MySQL | Python | Power BI | Excel
