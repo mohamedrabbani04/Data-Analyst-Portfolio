@@ -119,10 +119,10 @@ Revenue figures use delivered orders only.
 - `messy_orders_10k.csv`: raw dataset (10,000 rows)
 - `screenshots/`: query outputs
 
-[Back to portfolio](../../README.md)
-
 ## How to Reproduce
 1. Create a MySQL table with all columns as `VARCHAR` and load `messy_orders_10k.csv` into it as the raw table.
 2. Run `DataCleaning_Project.sql` to build the cleaned table.
 3. Run `Analysis_Queries.sql` on the cleaned table.
 
+
+[Back to portfolio](../../README.md)
