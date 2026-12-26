@@ -10,6 +10,7 @@ Hands-on projects in SQL, Python, Power BI and Excel. Each project folder has it
 | # | Project | What I did | Skills |
 |---|---|---|---|
 | 1 | [E-commerce Orders: SQL Data Cleaning](SQL/Ecommerce-Data-Cleaning) | Cleaned a messy 10,000-row orders dataset to 9,500 validated rows, then analysed sales by city, month, payment method and order status | MySQL, Window Functions, CASE, REGEXP, Data Types |
+| 2 | [BookMyShow: SQL Data Analysis](SQL/BookMyShow-Analysis/) | Answered 15 business questions on 6 related tables (112,689 bookings): revenue, top movies, venue ranking and monthly growth, guided by a YouTube tutorial | MySQL, Joins, Subqueries, Window Functions (RANK, LAG, NTILE), Data Modeling |
 
 ### Python
 | # | Project | What I did | Skills |
