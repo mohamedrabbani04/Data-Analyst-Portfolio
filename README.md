@@ -18,7 +18,9 @@ Hands-on projects in SQL, Python, Power BI and Excel. Each project folder has it
 | 1 | [Airbnb NYC: Python Data Cleaning](Python/Airbnb-Data-Cleaning) | Cleaned 48,895 NYC Airbnb listings: filled missing values, removed invalid prices, treated outliers with IQR and documented every decision | Python, Pandas, NumPy, Matplotlib, Data Cleaning, IQR |
 
 ### Power BI
-_Coming soon_
+| # | Project | What I did | Skills |
+|---|---|---|---|
+| 1 | [BookMyShow: Sales Dashboard](PowerBI/BookMyShow-Dashboard) | Connected a MySQL database to Power BI through a SQL view over 112,689 bookings and built an interactive dashboard showing revenue, tickets, top cities, categories and payment modes | Power BI, DAX, MySQL, SQL Views, Data Visualization |
 
 ### Excel
 | # | Project | What I did | Skills |
