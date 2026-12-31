@@ -20,7 +20,7 @@ Hands-on projects in SQL, Python, Power BI and Excel. Each project folder has it
 ### Power BI
 | # | Project | What I did | Skills |
 |---|---|---|---|
-| 1 | [BookMyShow: Sales Dashboard](PowerBI/BookMyShow-Dashboard) | Connected a MySQL database to Power BI through a SQL view over 112,689 bookings and built an interactive dashboard showing revenue, tickets, top cities, categories and payment modes | Power BI, DAX, MySQL, SQL Views, Data Visualization |
+| 1 | [BookMyShow: Sales Dashboard](PowerBI/BookMyShow_Dashboard) | Connected a MySQL database to Power BI through a SQL view over 112,689 bookings and built an interactive dashboard showing revenue, tickets, top cities, categories and payment modes | Power BI, DAX, MySQL, SQL Views, Data Visualization |
 
 ### Excel
 | # | Project | What I did | Skills |
